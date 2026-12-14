@@ -1,0 +1,9 @@
+ravi kumar, ravi.k.test@example.com, 98xxxxxxx, pune
+btech cse 2027, cgpa 7.8, some college pune. 12th 86%
+projects - hostel mess app in flask, students mark attendance with qr, used by our hostel ~200 ppl. also a weather bot on telegram python.
+did 2 month internship at a small startup (ExampleStartup, made-up name) made some react pages for their dashboard
+skills: python, c++, html css js, react bit, sql, git
+won 2nd in college hackathon 2025
+nptel python cert
+hobbies cricket gaming
+JD: Software Engineer Intern - need Python, REST APIs, SQL, Git, React a plus, good communication
