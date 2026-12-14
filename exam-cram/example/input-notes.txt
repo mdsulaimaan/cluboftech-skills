@@ -1,0 +1,7 @@
+Class notes - Computer Networks, Unit 2 (exam tomorrow 9am, short answers)
+p.12 OSI model has 7 layers: Physical, Data Link, Network, Transport, Session, Presentation, Application
+p.13 TCP is connection-oriented, reliable, uses 3-way handshake (SYN, SYN-ACK, ACK)
+p.13 UDP is connectionless, faster, no guarantee of delivery, used in video calls and DNS
+p.14 IP address identifies a device on a network; IPv4 is 32 bits, IPv6 is 128 bits
+p.15 Router works at Network layer, Switch works at Data Link layer
+p.15 DNS converts domain names to IP addresses
