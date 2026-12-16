@@ -1,0 +1,11 @@
+mock interview, HR round, 3 questions please
+
+RESUME (made-up example student)
+Name: Example Student
+B.Tech Computer Science, final year, CGPA 8.1
+Project: Mess-Track, a Flask web app for our hostel mess. Students mark if they will eat, the mess sees the count for each meal.
+Internship: 6 weeks, web development intern at a small local startup. Fixed bugs in their React dashboard.
+Skills: Python, Flask, SQL, React basics, Git
+Club: coding club volunteer, helped run one hackathon
+
+JOB: Software Engineer Intern, product startup. Wants: Python, REST APIs, SQL, working in a small team, learning fast.

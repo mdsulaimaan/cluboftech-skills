@@ -14,6 +14,7 @@ Every skill here was in an episode, and every one is tested before it goes up.
 | --- | --- | --- |
 | [resume-fixer](resume-fixer) | Turns messy notes and a job description into a clean, one-page, ATS-friendly resume. Never invents marks, numbers or skills. | #005 "Resume rejected?" |
 | [exam-cram](exam-cram) | Turns your own notes or PDF into key ideas, flashcards and a quiz that asks again what you got wrong. Uses only your material, with page numbers. | #006 "Why Rereading Your Notes Doesn't Work" |
+| [interview-coach](interview-coach) | A mock interview, one question at a time, with honest feedback and a better version of each answer. Uses only your own resume, never invents experience. | #007 |
 
 More every week. Comment the keyword under an episode to get the link in your DMs.
 
